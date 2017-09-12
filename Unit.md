@@ -18,7 +18,7 @@
 
 ## Subclasses (different types of units)
   * Boss
-    * Direct to finish to beat the level
+    * Direct to end to beat the level
   * Grunt
     * General unit for scouting
   * Self aware (needs name)
