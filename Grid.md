@@ -15,4 +15,4 @@
 ### NOTE: If board size is R * C
 * Array size should be (2R+1) * (2C+1)
 * MapID string should be C(R+1) + R(C+1) in length
-* Ex. Board = 5*6, array = 11*13, MapID should be 71 bits long
+* Ex. Board = 5 * 6, array = 11 * 13, MapID should be 71 bits long
