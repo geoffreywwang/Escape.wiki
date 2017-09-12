@@ -2,11 +2,11 @@
 * [Home]()
 ### Architecture
 * GameLogic
-  * [Grid]()
-  * [Unit]()
+  * [Grid](https://github.com/Razer0901/Minescripter/wiki/Grid)
+  * [Unit](https://github.com/Razer0901/Minescripter/wiki/Unit)
 * GameGraphics
   * TBD (Maybe LibGDX, or Swing)
 * Utilities
-  * [LogicUtil]()
-  * [Interpreter]()
-  * [Vec2D]()
+  * [LogicUtil](https://github.com/Razer0901/Minescripter/wiki/LogicUtil)
+  * [Interpreter](https://github.com/Razer0901/Minescripter/wiki/Interpreter)
+  * [Vec2D](https://github.com/Razer0901/Minescripter/wiki/Vec2D)
