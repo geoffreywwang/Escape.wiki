@@ -1,4 +1,5 @@
 *Superclass for all potential units*
+
 *For the most part, this class just stores data, logic is done on a higher level*
 
 ## Instance Fields
