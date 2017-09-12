@@ -1,9 +1,13 @@
 *Represents the layout of a "level"*
 
 ## Instance Fields
-  * Array of "cells" (squares) represented by ints (Ex. 0 = nothing, 1 = wall, 2 = spawn, 3 = finish)
-  * Spawn position represented by Vec2d
-  * Finish position represented by Vec2d
+  * Array of "cells" (squares)
+    * Enum... maybe?
+    * Ex. 0 = nothing, 1 = wall, 2 = spawn, 3 = finish
+  * spawnPosition
+    * Represented by Vec2d
+  * Finish position
+    * Represented by Vec2d
 
 ## Methods
   * getMapID
