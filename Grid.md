@@ -6,11 +6,11 @@
     * Ex. 0 = nothing, 1 = wall, 2 = spawn, 3 = finish
   * spawnPosition
     * Represented by Vec2d
-  * Finish position
+  * endPosition
     * Represented by Vec2d
 
 ## Methods
-  * getMapID
+  * getMapID()
     * As walls can be represented as 0 and 1, a grid's walls can be reduced into a string of 71 bits
     * Other information can be appended to the beginning or end of the string of bits
     * Bits can then be encoded into a shorter string (using ASCII, Base64, etc.)
