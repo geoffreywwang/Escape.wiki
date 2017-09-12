@@ -9,7 +9,7 @@
   * Move(steps), Move()
     * Move using the displacement vector
     * If distance is provided, move distance, else move forward until unable
-  * Turn(turningRight)
+  * Turn(turnRight)
     * Replaces displacement vector with one facing the correct direction
 
 ## Subclasses (different types of units)
