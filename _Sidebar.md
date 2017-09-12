@@ -9,4 +9,4 @@
 * Utilities
   * [LogicUtil](https://github.com/Razer0901/Minescripter/wiki/LogicUtil)
   * [Interpreter](https://github.com/Razer0901/Minescripter/wiki/Interpreter)
-  * [Vec2D](https://github.com/Razer0901/Minescripter/wiki/Vec2D)
+  * [Vec2d](https://github.com/Razer0901/Minescripter/wiki/Vec2d)
