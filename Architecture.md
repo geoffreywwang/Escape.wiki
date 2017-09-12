@@ -1,3 +1,5 @@
+*Class structure that will keep code organized and maintainable*
+
  - GameLogic
     - Grid
     - Unit
@@ -7,5 +9,3 @@
     - LogicUtil (static)
     - Interpreter (static)
     - Vec2D
-
-*Class structure that will keep code organized and maintainable*
