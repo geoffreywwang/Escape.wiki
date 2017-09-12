@@ -1,4 +1,4 @@
-*Class structure that will keep code organized and maintainable*
+*Codebase structure that will keep everything organized and maintainable*
 
  - GameLogic
     - Grid
