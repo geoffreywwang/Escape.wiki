@@ -1,6 +1,6 @@
 *Represents a position or displacement*
 
-### Instance Fields
+## Instance Fields
   * x (public)
   * y (public)
 
