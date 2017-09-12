@@ -1,5 +1,4 @@
-### General
-* About
+### [Home]()
 ### Architecture
 * GameLogic
   * [Grid]()
