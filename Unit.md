@@ -1,4 +1,5 @@
 *Superclass for all potential units*
+*For the most part, this class just stores data, logic is done on a higher level*
 
 ## Instance Fields
   * Current position
@@ -6,10 +7,9 @@
   * Displacement (stores a unit Vec2d obj that represents direction instead of an angle)
 
 ## Methods
-  * Move(steps), Move()
-    * Move using the displacement vector
-    * If distance is provided, move distance, else move forward until unable
-  * Turn(turnRight)
+  * move()
+    * Update position using the displacement vector
+  * turn(turnRight)
     * Replaces displacement vector with one facing the correct direction
 
 ## Subclasses (different types of units)
