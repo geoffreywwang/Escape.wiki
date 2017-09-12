@@ -3,9 +3,12 @@
 *For the most part, this class just stores data, logic is done on a higher level*
 
 ## Instance Fields
-  * Current position
-  * Value (scoring system)
-  * Displacement (stores a unit Vec2d obj that represents direction instead of an angle)
+  * currentPosition
+    * Self explanatory (updated by methods)
+  * value
+    * Used for scoring
+  * displacement
+    * An unit Vec2d obj that represents direction (instead of storing an angle)
 
 ## Methods
   * move()
