@@ -1,8 +1,9 @@
 *Represents the layout of a "level"*
 
 ## Instance Fields
-  * Array of "cells" (squares)
-    * Enum... maybe?
+  * map
+    * A 2d array that represents represents the layout of a "level"
+    * Use enum to represent thing in location... maybe?
     * Ex. 0 = nothing, 1 = wall, 2 = spawn, 3 = finish
   * spawnPosition
     * Represented by Vec2d
