@@ -1,5 +1,6 @@
 ### Minescripter
 * [Home](https://github.com/Razer0901/Minescripter/wiki/Home)
+  * [Resources](https://github.com/Razer0901/Minescripter/wiki/Resources)
 ### Architecture
 * GameLogic
   * [Game](https://github.com/Razer0901/Minescripter/wiki/Game)
