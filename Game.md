@@ -1,3 +1,3 @@
-* Executes the game *
+*Executes the game*
 
 TBD
