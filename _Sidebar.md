@@ -5,7 +5,8 @@
   * [Game](https://github.com/Razer0901/Minescripter/wiki/Game)
   * [Grid](https://github.com/Razer0901/Minescripter/wiki/Grid)
   * [Unit](https://github.com/Razer0901/Minescripter/wiki/Unit)
-  * [UnitAction](https://github.com/Razer0901/Minescripter/wiki/UnitAction)
+  * [Action](https://github.com/Razer0901/Minescripter/wiki/Action)
+  * [Mission](https://github.com/Razer0901/Minescripter/wiki/Mission)
 * GameGraphics
   * TBD (Maybe LibGDX, or Swing)
 * Utilities
