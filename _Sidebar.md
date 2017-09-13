@@ -9,7 +9,7 @@
   * [Action](https://github.com/Razer0901/Escape/wiki/Action)
   * [Mission](https://github.com/Razer0901/Escape/wiki/Mission)
 * GameGraphics
-  * TBD (Probably swing/awt, LibGDX, or Swing)
+  * TBD (Probably swing/awt, or LibGDX)
 * Utilities
   * [LogicUtil](https://github.com/Razer0901/Escape/wiki/LogicUtil)
   * [Interpreter](https://github.com/Razer0901/Escape/wiki/Interpreter)
