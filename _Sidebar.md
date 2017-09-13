@@ -1,4 +1,4 @@
-### Minescripter
+### Escape
 * [Home](https://github.com/Razer0901/Escape/wiki/Home)
 * [Resources](https://github.com/Razer0901/Escape/wiki/Resources)
 ### Architecture
