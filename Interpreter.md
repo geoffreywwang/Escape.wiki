@@ -1,4 +1,4 @@
-*Used to parse user script to determine unit action*
+*Interprets user script to determine missions*
 
 ## Methods
 * parseLine(line)
