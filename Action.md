@@ -2,7 +2,8 @@
 
 ## Instance fields
 * typeOfAction
-  * Enums (IDK what those are but they might work)
-* argument (INT?)
+  * Use enums...maybe?
+  * Ex. Turn, move, identify, etc.
+* argument
   * Stores argument for action 
   * Ex. Distance to travel, turnRight, etc
