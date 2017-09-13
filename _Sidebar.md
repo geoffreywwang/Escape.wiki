@@ -3,8 +3,8 @@
 * [Resources](https://github.com/Razer0901/Minescripter/wiki/Resources)
 ### Architecture
 * GameLogic
-  * [Game](https://github.com/Razer0901/Minescripter/wiki/Game)
-  * [Grid](https://github.com/Razer0901/Minescripter/wiki/Grid)
+  * [World](https://github.com/Razer0901/Minescripter/wiki/World)
+  * [Map](https://github.com/Razer0901/Minescripter/wiki/Map)
   * [Unit](https://github.com/Razer0901/Minescripter/wiki/Unit)
   * [Action](https://github.com/Razer0901/Minescripter/wiki/Action)
   * [Mission](https://github.com/Razer0901/Minescripter/wiki/Mission)
