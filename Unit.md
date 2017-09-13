@@ -3,12 +3,15 @@
 *For the most part, this class just stores data, logic is done on a higher level*
 
 ## Instance Fields
+  * name
+    * Pulled from a list of names
+    * Just for fun :P
   * currentPosition
     * Self explanatory (updated by methods)
   * value
     * Used for scoring
   * displacement
-    * An unit Vec2d obj that represents direction (instead of storing an angle)
+    * Unit Vec2d obj that represents direction (instead of storing an angle)
 
 ## Methods
   * move()
@@ -18,7 +21,7 @@
 
 ## Subclasses (different types of units)
   * Boss
-    * Direct to end to beat the level
+    * Direct to end to beat the world
   * Grunt
     * General unit for scouting
   * Self aware (needs name)
