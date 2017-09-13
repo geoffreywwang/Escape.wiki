@@ -1,16 +1,16 @@
 ### Minescripter
-* [Home](https://github.com/Razer0901/Minescripter/wiki/Home)
-* [Resources](https://github.com/Razer0901/Minescripter/wiki/Resources)
+* [Home](https://github.com/Razer0901/Escape/wiki/Home)
+* [Resources](https://github.com/Razer0901/Escape/wiki/Resources)
 ### Architecture
 * GameLogic
-  * [World](https://github.com/Razer0901/Minescripter/wiki/World)
-  * [Map](https://github.com/Razer0901/Minescripter/wiki/Map)
-  * [Unit](https://github.com/Razer0901/Minescripter/wiki/Unit)
-  * [Action](https://github.com/Razer0901/Minescripter/wiki/Action)
-  * [Mission](https://github.com/Razer0901/Minescripter/wiki/Mission)
+  * [World](https://github.com/Razer0901/Escape/wiki/World)
+  * [Map](https://github.com/Razer0901/Escape/wiki/Map)
+  * [Unit](https://github.com/Razer0901/Escape/wiki/Unit)
+  * [Action](https://github.com/Razer0901/Escape/wiki/Action)
+  * [Mission](https://github.com/Razer0901/Escape/wiki/Mission)
 * GameGraphics
-  * TBD (Maybe LibGDX, or Swing)
+  * TBD (Probably swing/awt, LibGDX, or Swing)
 * Utilities
-  * [LogicUtil](https://github.com/Razer0901/Minescripter/wiki/LogicUtil)
-  * [Interpreter](https://github.com/Razer0901/Minescripter/wiki/Interpreter)
-  * [Vec2d](https://github.com/Razer0901/Minescripter/wiki/Vec2d)
+  * [LogicUtil](https://github.com/Razer0901/Escape/wiki/LogicUtil)
+  * [Interpreter](https://github.com/Razer0901/Escape/wiki/Interpreter)
+  * [Vec2d](https://github.com/Razer0901/Escape/wiki/Vec2d)
