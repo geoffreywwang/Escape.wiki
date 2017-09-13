@@ -17,6 +17,6 @@
     * Bits can then be encoded into a shorter string (using ASCII, Base64, etc.) for identification/reuse
 
 ## Misc.
-### NOTE: Map sizes should be odd * odd
+NOTE: Map sizes should be odd * odd
 * RoadBlocks will the located in a cell (not between cells)
 * MapID string should be **???** in length
