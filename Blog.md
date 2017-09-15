@@ -12,9 +12,9 @@
    * Work in your branch
    * Master will be protected, so use "pull requests" to merge into master
    * *When working, if there is something someone else is working on that you need, just create a placeholder in your branch*
-* 
+
 ### Tasks - Check issues tab
-Haydn: Mission/Action
-Andy: World (Unit)
-Kan: Map
-Geoffrey: Research graphics implementation
+* Haydn: Mission/Action
+* Andy: World (Unit)
+* Kan: Map
+* Geoffrey: Research graphics implementation
